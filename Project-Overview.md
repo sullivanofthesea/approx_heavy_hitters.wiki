@@ -14,5 +14,5 @@ Estimates high-frequency file paths and computes file size percentiles using a C
 - Configurable via CLI or JSON
 - Unit tested with Go’s `testing` package
 
-See [Development Notes](Development-Notes) for TODOs
+See [dev-notes](Development-Notes) for TODOs
 
