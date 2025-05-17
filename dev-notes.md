@@ -1,5 +1,3 @@
-# Development Notes
-
 ## Architecture
 
 - `main.go`: Entry point and CLI config
