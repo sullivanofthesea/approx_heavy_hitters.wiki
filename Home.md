@@ -1,4 +1,4 @@
-Welcome to the approx_heavy_hitters wiki!
+Welcome to the approx_heavy_hitters wiki
 
 # approx_heavy_hitters
 
